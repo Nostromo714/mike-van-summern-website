@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+/* Navigation list item spacing */
+nav ul li {
+  padding: 3rem;
+}
